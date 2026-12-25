@@ -13,7 +13,7 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 - The bot stores your Discord user ID, your display name and your game progress, and only once you play.
 - It doesn't store your messages. It never asks for your email address, real name or payment details.
 - Your information is never sold, used for advertising or used to train AI.
-- You can ask for your information to be deleted at any time.
+- You can delete your information at any time with `/delete-my-data`.
 
 ## 1. What the bot stores
 
@@ -53,21 +53,23 @@ I don't sell your information or share it with anyone else, unless the law requi
 
 ## 5. Where it is kept, and how it is protected
 
-The information is kept on private computers that I run, not on a public website or service. On the computer that runs the bot, its folder is restricted to the account that runs it. No system is perfectly secure. If someone gains unauthorised access to your information, I will tell Discord, and I will tell the people affected as the law and Discord's rules require.
+The information is kept on private computers that I run, not on a public website or service. On the computer that runs the bot, its folder is restricted to the account that runs it. The saved game and its backup copies are encrypted. The key is kept on the same computer, because the bot needs it to start, so encryption protects a file that is copied or leaked but not against someone who gains full access to that computer. No system is perfectly secure. If someone gains unauthorised access to your information, I will tell Discord, and I will tell the people affected as the law and Discord's rules require.
 
 ## 6. How long it is kept
 
-- **Player and server information** is kept while the game is running, so that your progress is still there when you come back. It is deleted sooner if you ask.
+- **Player and server information** is kept while the game is running, so that your progress is still there when you come back. It is deleted sooner if you use `/delete-my-data` or ask me to delete it.
 - **If the bot is removed from a server,** that server's game is kept so that it can carry on if the bot is added again. Someone who manages the server can ask for it to be deleted.
-- **Backup copies** are made when an admin uses `/reset`, and sometimes before an update, so that mistakes can be undone. This means `/reset` alone doesn't delete everything. A deletion request covers the backup copies too.
+- **Backup copies** are made when an admin uses `/reset`, and sometimes before an update, so that mistakes can be undone. This means `/reset` alone doesn't delete everything. Deleting your information with `/delete-my-data`, or asking me to do it, covers the backup copies too.
 - **Technical logs** are kept for a limited time, and older entries are removed as new ones are added.
 - **If the bot is shut down for good,** all the stored information will be deleted.
 
 ## 7. Your choices and rights
 
-To ask for your information to be deleted, or to get a copy of it or have it corrected, contact [artefactexplorergame@gmail.com](mailto:artefactexplorergame@gmail.com). Please include your **Discord user ID**. To find it, turn on Developer Mode in Discord's Advanced settings, then right-click your name and choose Copy User ID. I may ask you to confirm that the account is yours.
+**To delete your information,** use `/delete-my-data` on any server that has the bot. After you confirm, it straight away removes your name, coins, level and XP on every server where you've played, and from the backup copies. It can't be undone. If you play again afterwards, the bot will start a new record.
 
-I will reply and complete the request as soon as I can, and within 30 days at most. Deleting your information removes your name, coins, level and XP on every server, and it can't be undone. If you play again afterwards, the bot will start a new record.
+**If you can't use the command,** or you want a copy of your information or to have it corrected, contact [artefactexplorergame@gmail.com](mailto:artefactexplorergame@gmail.com). Please include your **Discord user ID**. To find it, turn on Developer Mode in Discord's Advanced settings, then right-click your name and choose Copy User ID. I may ask you to confirm that the account is yours.
+
+I will reply and complete the request as soon as I can, and within 30 days at most.
 
 Messages the bot has already posted on a server, such as ship's log entries, stay in that server's channels. The server's moderators can delete them, and you can ask me for help with this too.
 
