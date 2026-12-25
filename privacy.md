@@ -1,0 +1,86 @@
+---
+title: Privacy Policy
+---
+
+# Artefact Explorer: Privacy Policy
+
+**Last updated:** 25 December 2026
+
+This policy explains what information Artefact Explorer (the "bot") collects, why, and how to have it deleted. The bot is run by Matthew Cornish ("I", "me"), who is responsible for the information it stores.
+
+## In short
+
+- The bot stores your Discord user ID, your display name and your game progress, and only once you play.
+- It doesn't store your messages. It never asks for your email address, real name or payment details.
+- Your information is never sold, used for advertising or used to train AI.
+- You can ask for your information to be deleted at any time.
+
+## 1. What the bot stores
+
+**About players.** When you press a button that does something in the game, the bot stores:
+
+- your Discord user ID;
+- the display name you were using on that server when you last earned a reward there;
+- your coins on that server;
+- your level and XP, which are shared between all the servers where you play;
+- short-lived game details, such as when you can next refuel or unload, whether you helped with the current mission, and what you caught on the latest exploration.
+
+**About servers.** For each server that uses the bot, it stores:
+
+- the server's ID, and the IDs of the channels and messages the game uses;
+- the state of the game, such as the ship's fuel, destination, stars, and artefact and mission totals;
+- the last few lines of the ship's log, and any log lines or notifications waiting to be posted. These can include the display names of players and admins, and what they did.
+
+**Technical logs.** The bot keeps a log on the computer that runs it, to help find faults. It records events such as the bot starting up, the names of the servers it is in, and errors.
+
+## 2. What the bot doesn't store
+
+Discord sends every bot some routine information about the servers it is in, such as the server's channels, and the fact that a message was posted. The bot doesn't have Discord's Message Content permission, so it can't read ordinary conversations. The exception is a message that mentions the bot or is sent to it directly, which Discord does pass on; the bot ignores these and doesn't save them. It doesn't use this routine information beyond what it needs to run the game. Some of it is held in the computer's memory while the bot is running, and it isn't saved.
+
+## 3. What the information is used for
+
+It is used only to run the game: to keep track of the ship and your progress, apply cooldowns, give rewards, show the leaderboard and ship's log, and fix problems.
+
+If UK or EU data protection law applies to you, the legal basis is legitimate interests: the game can't work without remembering who played and what they earned.
+
+## 4. Who can see it
+
+- **People on your server.** The game panel, the ship's log and `/leaderboard` show players' display names with their actions, rewards, coins, level and XP. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. The reply to `/profile` is visible only to you.
+- **Discord.** The bot works through Discord, so everything it posts is also handled by Discord under [Discord's Privacy Policy](https://discord.com/privacy).
+- **Me.** I can see the stored information in order to run and fix the bot.
+
+I don't sell your information or share it with anyone else, unless the law requires it.
+
+## 5. Where it is kept, and how it is protected
+
+The information is kept on private computers that I run, not on a public website or service. On the computer that runs the bot, its folder is restricted to the account that runs it. No system is perfectly secure. If someone gains unauthorised access to your information, I will tell Discord, and I will tell the people affected as the law and Discord's rules require.
+
+## 6. How long it is kept
+
+- **Player and server information** is kept while the game is running, so that your progress is still there when you come back. It is deleted sooner if you ask.
+- **If the bot is removed from a server,** that server's game is kept so that it can carry on if the bot is added again. Someone who manages the server can ask for it to be deleted.
+- **Backup copies** are made when an admin uses `/reset`, and sometimes before an update, so that mistakes can be undone. This means `/reset` alone doesn't delete everything. A deletion request covers the backup copies too.
+- **Technical logs** are kept for a limited time, and older entries are removed as new ones are added.
+- **If the bot is shut down for good,** all the stored information will be deleted.
+
+## 7. Your choices and rights
+
+To ask for your information to be deleted, or to get a copy of it or have it corrected, contact [artefactexplorergame@gmail.com](mailto:artefactexplorergame@gmail.com). Please include your **Discord user ID**. To find it, turn on Developer Mode in Discord's Advanced settings, then right-click your name and choose Copy User ID. I may ask you to confirm that the account is yours.
+
+I will reply and complete the request as soon as I can, and within 30 days at most. Deleting your information removes your name, coins, level and XP on every server, and it can't be undone. If you play again afterwards, the bot will start a new record.
+
+Messages the bot has already posted on a server, such as ship's log entries, stay in that server's channels. The server's moderators can delete them, and you can ask me for help with this too.
+
+Depending on where you live, you may have other rights, such as the right to object to how your information is used. You can also complain to your local data protection authority.
+
+## 8. Children
+
+The bot isn't meant for anyone under 13, or under the minimum age for using Discord in their country if that is higher. If you think that someone under that age has used the bot, contact me and I will delete their information.
+
+## 9. Changes to this policy
+
+If the bot starts to collect or use information differently, I will update this page and the date at the top.
+
+## 10. Contact
+
+For any question about privacy, contact [artefactexplorergame@gmail.com](mailto:artefactexplorergame@gmail.com).
