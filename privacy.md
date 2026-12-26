@@ -24,13 +24,13 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 - the display name you were using on that server when you last earned a reward there;
 - your coins on that server;
 - your level and XP, which are shared between all the servers where you play;
-- short-lived game details, such as when you can next refuel or unload, whether you helped with the current mission, and what you caught on the latest exploration.
+- short-lived game details, such as when you can next refuel or unload, whether you helped with the current mission, whether you used the automatic collector on the latest exploration, and what you or it caught.
 
 **About servers.** For each server that uses the bot, it stores:
 
 - the server's ID, and the IDs of the channels and messages the game uses;
 - the coop name, if an admin has chosen one;
-- the state of the game, such as the ship's fuel, destination, stars, and artefact and mission totals;
+- the state of the game, such as the ship's fuel, destination, stars, upgrades, and artefact and mission totals;
 - the last few lines of the ship's log, and any log lines or notifications waiting to be posted. These can include the display names of players and admins, and what they did.
 
 **Technical logs.** The bot keeps a log on the computer that runs it, to help find faults. It records events such as the bot starting up, the names of the servers it is in, and errors.
