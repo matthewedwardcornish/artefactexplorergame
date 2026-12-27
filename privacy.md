@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Artefact Explorer: Privacy Policy
 
-**Last updated:** 26 December 2026
+**Last updated:** 27 December 2026
 
 This policy explains what information Artefact Explorer (the "bot") collects, why, and how to have it deleted. The bot is run by Matthew Cornish ("I", "me"), who is responsible for the information it stores.
 
@@ -47,7 +47,7 @@ If UK or EU data protection law applies to you, the legal basis is legitimate in
 
 ## 4. Who can see it
 
-- **People on your server.** The game panel, the ship's log and `/leaderboard` show players' display names with their actions, rewards, coins, level and XP. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. The reply to `/profile` is visible only to you.
+- **People on your server.** The game panel, the ship's log and `/leaderboard` show players' display names with their actions, rewards, coins, level and XP. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. The reply to `/profile` shows your display name, coins, level and XP to everyone in the channel where you use it, unless you choose the `private` option.
 - **People on other servers.** If an admin gives the server's coop a name, `/global-leaderboard` shows that name on every server that uses the bot, with the ship's type and stars and the coop's artefact and mission totals. It doesn't show the server's Discord name or ID, or anything about individual players. Please don't put personal information in a coop name. An admin can change or remove the name at any time with `/coop-name`, and a coop without a name isn't listed.
 - **Discord.** The bot works through Discord, so everything it posts is also handled by Discord under [Discord's Privacy Policy](https://discord.com/privacy).
 - **Me.** I can see the stored information in order to run and fix the bot.
