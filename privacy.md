@@ -10,7 +10,7 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 
 ## In short
 
-- The bot stores your Discord user ID, your display name and your game progress, and only once you play.
+- The bot stores your Discord user ID, your display name and your game progress, and only once you play or use one of the bot's commands.
 - It doesn't store your messages. It never asks for your email address, real name or payment details.
 - Your information is never sold, used for advertising or used to train AI.
 - A server's admins can give its coop a name, which players on other servers can see along with the ship's progress.
@@ -18,12 +18,13 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 
 ## 1. What the bot stores
 
-**About players.** When you press a button that does something in the game, the bot stores:
+**About players.** When you press a button that does something in the game, the bot stores the details below. If you only look at something, such as a leaderboard, or use a command other than `/delete-my-data`, it stores just your user ID and the threads it has added you to.
 
 - your Discord user ID;
 - the display name you were using on that server when you last earned a reward there;
 - your coins on that server;
 - your level and XP, which are shared between all the servers where you play;
+- which of the game's threads the bot has added you to, so that it doesn't add you again if you leave;
 - short-lived game details, such as when you can next refuel or unload, whether you helped with the current mission, whether you used the automatic collector on the latest exploration, and what you or it caught.
 
 **About servers.** For each server that uses the bot, it stores:
@@ -41,7 +42,7 @@ Discord sends every bot some routine information about the servers it is in, suc
 
 ## 3. What the information is used for
 
-It is used only to run the game: to keep track of the ship and your progress, apply cooldowns, give rewards, show the leaderboards and ship's log, and fix problems.
+It is used only to run the game: to keep track of the ship and your progress, add you to the game's threads, apply cooldowns, give rewards, show the leaderboards and ship's log, and fix problems.
 
 If UK or EU data protection law applies to you, the legal basis is legitimate interests: the game can't work without remembering who played and what they earned.
 
@@ -68,7 +69,7 @@ The information is kept on private computers that I run, not on a public website
 
 ## 7. Your choices and rights
 
-**To delete your information,** use `/delete-my-data` on any server that has the bot. After you confirm, it straight away removes your name, coins, level and XP on every server where you've played, and from the backup copies. It can't be undone. If you play again afterwards, the bot will start a new record.
+**To delete your information,** use `/delete-my-data` on any server that has the bot. After you confirm, it straight away removes your name, coins, level, XP and the record of threads you were added to on every server where you've played, and from the backup copies. It can't be undone. If you play again afterwards, the bot will start a new record.
 
 **If you can't use the command,** or you want a copy of your information or to have it corrected, contact [artefactexplorergame@gmail.com](mailto:artefactexplorergame@gmail.com). Please include your **Discord user ID**. To find it, turn on Developer Mode in Discord's Advanced settings, then right-click your name and choose Copy User ID. I may ask you to confirm that the account is yours.
 
