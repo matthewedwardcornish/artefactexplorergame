@@ -22,7 +22,9 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 
 - your Discord user ID;
 - the display name you were using on that server when you last earned a reward there;
-- your coins on that server;
+- your coins on that server, and how many you have earned there overall;
+- how many coins you have spent on the ship's upgrades there, and how many of each upgrade you bought. For purchases made before the bot saved this, it was worked out once from the bot's own messages in the ship's log;
+- counts of what you have done in the game on that server: jobs done (by type), ships launched and landed, explorations and journeys home started, how much of each fuel you have added, how much cargo you have unloaded, and how many artefacts of each rarity you or your automatic collector have collected;
 - your level and XP, which are shared between all the servers where you play;
 - which of the game's threads the bot has added you to, so that it doesn't add you again if you leave;
 - short-lived game details, such as when you can next refuel or unload, whether you helped with the current mission, whether you used the automatic collector on the latest exploration, and what you or it caught.
@@ -42,13 +44,13 @@ Discord sends every bot some routine information about the servers it is in, suc
 
 ## 3. What the information is used for
 
-It is used only to run the game: to keep track of the ship and your progress, add you to the game's threads, apply cooldowns, give rewards, show the leaderboards and ship's log, and fix problems.
+It is used only to run the game: to keep track of the ship and your progress, add you to the game's threads, apply cooldowns, give rewards, show the leaderboards, statistics and ship's log, and fix problems.
 
 If UK or EU data protection law applies to you, the legal basis is legitimate interests: the game can't work without remembering who played and what they earned.
 
 ## 4. Who can see it
 
-- **People on your server.** The game panel, the ship's log and `/leaderboard` show players' display names with their actions, rewards, coins, level and XP. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. `/profile` posts your display name, coins, level and XP to everyone in the channel where you use it, unless you choose the `private` option.
+- **People on your server.** The game panel, the ship's log and the leaderboards show players' display names with their actions, rewards, coins, coins earned overall, level, XP, what they have spent on the ship's upgrades, and their counts of jobs, launches, landings, fuel and cargo. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. `/profile` posts your display name, coins, level and XP to everyone in the channel where you use it, unless you choose the `private` option.
 - **People on other servers.** If an admin gives the server's coop a name, `/global-leaderboard` shows that name on every server that uses the bot, with the ship's type and stars and the coop's artefact and mission totals. It doesn't show the server's Discord name or ID, or anything about individual players. Please don't put personal information in a coop name. An admin can change or remove the name at any time with `/coop-name`, and a coop without a name isn't listed.
 - **Discord.** The bot works through Discord, so everything it posts is also handled by Discord under [Discord's Privacy Policy](https://discord.com/privacy).
 - **Me.** I can see the stored information in order to run and fix the bot.
@@ -69,7 +71,7 @@ The information is kept on private computers that I run, not on a public website
 
 ## 7. Your choices and rights
 
-**To delete your information,** use `/delete-my-data` on any server that has the bot. After you confirm, it straight away removes your name, coins, level, XP and the record of threads you were added to on every server where you've played, and from the backup copies. It can't be undone. If you play again afterwards, the bot will start a new record.
+**To delete your information,** use `/delete-my-data` on any server that has the bot. After you confirm, it straight away removes your name, coins, coins earned, level, XP, upgrade spending, game counts and the record of threads you were added to on every server where you've played, and from the backup copies. It can't be undone. If you play again afterwards, the bot will start a new record.
 
 **If you can't use the command,** or you want a copy of your information or to have it corrected, contact [artefactexplorergame@gmail.com](mailto:artefactexplorergame@gmail.com). Please include your **Discord user ID**. To find it, turn on Developer Mode in Discord's Advanced settings, then right-click your name and choose Copy User ID. I may ask you to confirm that the account is yours.
 
