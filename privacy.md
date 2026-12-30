@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Artefact Explorer: Privacy Policy
 
-**Last updated:** 27 December 2026
+**Last updated:** 29 December 2026
 
 This policy explains what information Artefact Explorer (the "bot") collects, why, and how to have it deleted. The bot is run by Matthew Cornish ("I", "me"), who is responsible for the information it stores.
 
@@ -33,10 +33,11 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 
 - the server's ID, and the IDs of the channels and messages the game uses;
 - the coop name, if an admin has chosen one;
+- the message that an admin has put on the game panel, if there is one, and when it was last changed;
 - the state of the game, such as the ship's fuel, destination, stars, upgrades, and artefact and mission totals;
 - the last few lines of the ship's log, and any log lines or notifications waiting to be posted. These can include the display names of players and admins, and what they did.
 
-**Technical logs.** The bot keeps a log on the computer that runs it, to help find faults. It records events such as the bot starting up, the names of the servers it is in, and errors.
+**Technical logs.** The bot keeps a log on the computer that runs it, to help find faults. It records events such as the bot starting up, the names of the servers it is in, and errors. If something goes wrong, the bot also sends a short description of the error to me as a private Discord message, which could include a display name. An outside service, Healthchecks.io, tells me if the bot stops working. It only receives a regular signal that the bot is running, and nothing about players or servers.
 
 ## 2. What the bot doesn't store
 
@@ -50,7 +51,7 @@ If UK or EU data protection law applies to you, the legal basis is legitimate in
 
 ## 4. Who can see it
 
-- **People on your server.** The game panel, the ship's log and the leaderboards show players' display names with their actions, rewards, coins, coins earned overall, level, XP, what they have spent on the ship's upgrades, and their counts of jobs, launches, landings, fuel, cargo and artefacts. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. `/profile` posts your display name, coins, level and XP to everyone in the channel where you use it, unless you choose the `private` option.
+- **People on your server.** If an admin puts a message on the game panel with `/admin-message`, everyone who can see the panel can read it. Please don't put personal information in it. An admin can change or remove it at any time. The game panel, the ship's log and the leaderboards show players' display names with their actions, rewards, coins, coins earned overall, level, XP, what they have spent on the ship's upgrades, and their counts of jobs, launches, landings, fuel, cargo and artefacts. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. `/profile` posts your display name, coins, level and XP to everyone in the channel where you use it, unless you choose the `private` option.
 - **People on other servers.** If an admin gives the server's coop a name, `/global-leaderboard` shows that name on every server that uses the bot, with the ship's type and stars and the coop's artefact and mission totals. It doesn't show the server's Discord name or ID, or anything about individual players. Please don't put personal information in a coop name. An admin can change or remove the name at any time with `/coop-name`, and a coop without a name isn't listed.
 - **Discord.** The bot works through Discord, so everything it posts is also handled by Discord under [Discord's Privacy Policy](https://discord.com/privacy).
 - **Me.** I can see the stored information in order to run and fix the bot.
@@ -65,7 +66,7 @@ The information is kept on private computers that I run, not on a public website
 
 - **Player and server information** is kept while the game is running, so that your progress is still there when you come back. It is deleted sooner if you use `/delete-my-data` or ask me to delete it.
 - **If the bot is removed from a server,** that server's game, including its coop name, is kept so that it can carry on if the bot is added again. Someone who manages the server can ask for it to be deleted. The coop isn't shown on the global leaderboard while the bot is away.
-- **Backup copies** are made when an admin uses `/reset`, and sometimes before an update, so that mistakes can be undone. They can include an earlier coop name. This means `/reset` alone doesn't delete everything. Deleting your information with `/delete-my-data`, or asking me to do it, covers the backup copies too.
+- **Backup copies** are made when an admin uses `/reset`, and sometimes before an update, so that mistakes can be undone. They can include an earlier coop name or admin message. This means `/reset` alone doesn't delete everything. Deleting your information with `/delete-my-data`, or asking me to do it, covers the backup copies too.
 - **Technical logs** are kept for a limited time, and older entries are removed as new ones are added.
 - **If the bot is shut down for good,** all the stored information will be deleted.
 
