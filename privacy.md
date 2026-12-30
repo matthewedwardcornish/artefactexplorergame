@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Artefact Explorer: Privacy Policy
 
-**Last updated:** 29 December 2026
+**Last updated:** 30 December 2026
 
 This policy explains what information Artefact Explorer (the "bot") collects, why, and how to have it deleted. The bot is run by Matthew Cornish ("I", "me"), who is responsible for the information it stores.
 
@@ -29,6 +29,8 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 - which of the game's threads the bot has added you to, so that it doesn't add you again if you leave;
 - short-lived game details, such as when you can next refuel or unload, whether you helped with the current mission, whether you used the automatic collector on the latest exploration, and what you or it caught.
 
+When you use `/profile`, the bot fetches your Discord profile picture to put on the card it posts. It doesn't save the picture.
+
 **About servers.** For each server that uses the bot, it stores:
 
 - the server's ID, and the IDs of the channels and messages the game uses;
@@ -51,7 +53,7 @@ If UK or EU data protection law applies to you, the legal basis is legitimate in
 
 ## 4. Who can see it
 
-- **People on your server.** If an admin puts a message on the game panel with `/admin-message`, everyone who can see the panel can read it. Please don't put personal information in it. An admin can change or remove it at any time. The game panel, the ship's log and the leaderboards show players' display names with their actions, rewards, coins, coins earned overall, level, XP, what they have spent on the ship's upgrades, and their counts of jobs, launches, landings, fuel, cargo and artefacts. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. `/profile` posts your display name, coins, level and XP to everyone in the channel where you use it, unless you choose the `private` option.
+- **People on your server.** If an admin puts a message on the game panel with `/admin-message`, everyone who can see the panel can read it. Please don't put personal information in it. An admin can change or remove it at any time. The game panel, the ship's log and the leaderboards show players' display names with their actions, rewards, coins, coins earned overall, level, XP, what they have spent on the ship's upgrades, and their counts of jobs, launches, landings, fuel, cargo and artefacts. Anyone who can see those channels can see this. Because levels are shared, your level on one server also shows on the leaderboard of any other server where you play. The bot doesn't say which other servers those are. `/profile` posts a card with your Discord profile picture, display name, title, rank, coins, level, XP and counts of artefacts, fuel, landings and jobs to everyone in the channel where you use it, unless you choose the `private` option.
 - **People on other servers.** If an admin gives the server's coop a name, `/global-leaderboard` shows that name on every server that uses the bot, with the ship's type and stars and the coop's artefact and mission totals. It doesn't show the server's Discord name or ID, or anything about individual players. Please don't put personal information in a coop name. An admin can change or remove the name at any time with `/coop-name`, and a coop without a name isn't listed.
 - **Discord.** The bot works through Discord, so everything it posts is also handled by Discord under [Discord's Privacy Policy](https://discord.com/privacy).
 - **Me.** I can see the stored information in order to run and fix the bot.
