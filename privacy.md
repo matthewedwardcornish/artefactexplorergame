@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Artefact Explorer: Privacy Policy
 
-**Last updated:** 30 December 2026
+**Last updated:** 2 January 2027
 
 This policy explains what information Artefact Explorer (the "bot") collects, why, and how to have it deleted. The bot is run by Matthew Cornish ("I", "me"), who is responsible for the information it stores.
 
@@ -24,7 +24,7 @@ This policy explains what information Artefact Explorer (the "bot") collects, wh
 - your Discord user ID;
 - the display name you were using on that server when you last earned a reward there;
 - your coins on that server, and how many you have earned there overall;
-- how many coins you have spent on the ship's upgrades there, and how many of each upgrade you bought. For purchases made before the bot saved this, it was worked out once from the bot's own messages in the ship's log;
+- how many coins you have put into the ship's upgrades there and, from before January 2027, how many of each upgrade you bought. For purchases made before the bot saved this, it was worked out once from the bot's own messages in the ship's log;
 - counts of what you have done in the game on that server: jobs done (by type), ships launched and landed, explorations and journeys home started, how much of each fuel you have added, how much cargo you have unloaded, and how many artefacts of each rarity you or your automatic collector have collected;
 - your level and XP, which are shared between all the servers where you play;
 - whether you have chosen to be hidden from the all-servers leaderboards;
@@ -40,7 +40,7 @@ If you turn on **Ship pings** in the game's settings thread, or with `/receive-n
 - the server's ID, and the IDs of the channels, messages and role the game uses;
 - the coop name, if an admin has chosen one;
 - the message that an admin has put on the game panel, if there is one, and when it was last changed;
-- the state of the game, such as the ship's fuel, destination, stars, upgrades, and artefact and mission totals;
+- the state of the game, such as the ship's fuel, destination, stars, upgrades, coins collected towards the next upgrades, and artefact and mission totals;
 - the last few lines of the ship's log, and any log lines or notifications waiting to be posted. These can include the display names of players and admins, and what they did.
 
 **Technical logs.** The bot keeps a log on the computer that runs it, to help find faults. It records events such as the bot starting up, the names of the servers it is in, and errors. If something goes wrong, the bot also sends a short description of the error to me as a private Discord message, which could include a display name. An outside service, Healthchecks.io, tells me if the bot stops working. It only receives a regular signal that the bot is running, and nothing about players or servers.
